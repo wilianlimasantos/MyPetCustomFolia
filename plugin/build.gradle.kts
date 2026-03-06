@@ -28,8 +28,8 @@ dependencies {
     compileOnly("org.spigotmc:spigot-api:1.21.4-R0.1-SNAPSHOT")
     compileOnly("org.mozilla:rhino:1.7.15")
 
-    compileOnly("org.slf4j:slf4j-api:1.7.30")
-    compileOnly("org.slf4j:slf4j-nop:1.7.30")
+    compileOnly("org.slf4j:slf4j-api:2.0.17")
+    compileOnly("org.slf4j:slf4j-nop:2.0.17")
 
     compileOnly("org.apache.logging.log4j:log4j-core:2.17.1")
 
