@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("org.bukkit:bukkit:1.15.2-R0.1-SNAPSHOT")
+    compileOnly("org.bukkit:bukkit:1.20.5-R0.1-SNAPSHOT")
 
     compileOnly("org.fusesource.jansi:jansi:1.18")
     compileOnly("com.google.code.gson:gson:2.8.9")
